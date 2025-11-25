@@ -95,3 +95,6 @@ Notes about Quasar
   - Replace the default header markup in `src/components/DraggablePopup.vue` with your preferred UI elements.
 
 This project builds in Vite library mode and externalizes `vue` and `quasar` as peers.
+
+# Package url
+https://www.npmjs.com/package/vue-draggable-popuphe p
