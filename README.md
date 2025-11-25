@@ -97,4 +97,4 @@ Notes about Quasar
 This project builds in Vite library mode and externalizes `vue` and `quasar` as peers.
 
 # Package url
-https://www.npmjs.com/package/vue-draggable-popuphe p
+https://www.npmjs.com/package/vue-draggable-popup
